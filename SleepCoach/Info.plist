@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>NSHealthShareUsageDescription</key>
+	<string>Sleep Coach needs access to your sleep data from Apple Watch to show you how well you slept last night and help you track your sleep goals.</string>
+	<key>NSHealthUpdateUsageDescription</key>
+	<string>Sleep Coach may write sleep schedule data to help you track your bedtime goals.</string>
+	<key>UIBackgroundModes</key>
+	<array>
+		<string>processing</string>
+	</array>
+</dict>
+</plist>
